@@ -1,4 +1,5 @@
  Welcome to the CanebalzaSSJ wiki!
+
  "**CanebalzaSSJ**" Medical Agenda is an open-source web application designed to simplify appointment management for medical offices. Built on the solid foundation of Spring Boot, this application offers the following features:
 
 Appointment management: Schedule, modify, and cancel appointments intuitively.
